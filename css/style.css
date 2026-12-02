@@ -531,6 +531,107 @@ body:has(dialog[open]) {
     background-color: var(--colour-primary-dark);
 }
 
+/* Extra file buttons in a pop-up (e.g. Poster, Write-up): outlined instead of filled */
+.dialog-files {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.pdf-button.secondary {
+    background-color: white;
+    color: var(--colour-primary-dark);
+    border: 2px solid var(--colour-primary);
+}
+
+.pdf-button.secondary:hover {
+    background-color: #fdeeee;
+}
+
+/* Small "Course prize" label on a tile */
+.assignment-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 2px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background-color: #fff4d6;   /* soft gold */
+    color: #8a6100;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Font Awesome replaces <i> with <svg>, so the tile icon rule must not resize the badge icon */
+.assignment-tile .assignment-badge svg,
+.assignment-tile .assignment-badge i {
+    font-size: 11px;
+    color: #c99700;
+}
+
+/* Award banner (course prize) */
+.award {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 20px 0 8px;
+    padding: 18px 22px;
+    border: 2px solid #e8c35a;
+    border-radius: 8px;
+    background-color: #fffaf0;
+}
+
+.award-icon,
+.award > svg {
+    flex-shrink: 0;
+    font-size: 34px;
+    color: #c99700;
+}
+
+.award-text {
+    flex: 1;
+}
+
+.award-text p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.award-title {
+    font-weight: bold;
+}
+
+.award-detail {
+    font-size: 14px;
+    opacity: 75%;
+}
+
+.award-button {
+    flex-shrink: 0;
+    padding: 10px 16px;
+    border: 2px solid #c99700;
+    border-radius: 8px;
+    background-color: white;
+    color: #8a6100;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.award-button:hover {
+    background-color: #fff4d6;
+}
+
+.award-button:focus-visible {
+    outline: 3px solid var(--colour-primary-dark);
+    outline-offset: 3px;
+}
+
+/* Vietnamese words: Georgia lacks some Vietnamese accents, so use a font that has them all */
+[lang="vi"] {
+    font-family: "Times New Roman", Times, serif;
+}
+
 /* Grey prompt text to replace with your own writing */
 .placeholder {
     color: gray;
@@ -792,6 +893,21 @@ body:has(dialog[open]) {
 
     .dialog-pdf {
         display: none;
+    }
+
+    /* Award banner: stack the text and button under the trophy */
+    .award {
+        flex-wrap: wrap;
+        gap: 12px 16px;
+        padding: 16px;
+    }
+
+    .award-text {
+        flex: 1 1 200px;
+    }
+
+    .award-button {
+        width: 100%;
     }
 
     /* Hobbies: 2 columns. Wide tiles span both columns. */

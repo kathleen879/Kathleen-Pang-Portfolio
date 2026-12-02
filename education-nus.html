@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What I learnt at the National University of Singapore</title>
-    <link rel="stylesheet" href="css/style.css?v=5">
-    <script src="js/main.js?v=5" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=6">
+    <script src="js/main.js?v=6" defer></script>
     <script src="https://kit.fontawesome.com/9365b38aae.js" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -50,75 +50,34 @@
                  1. a <button class="assignment-tile"> (the small icon card), and
                  2. a <dialog> (the pop-up) whose id matches the button's data-dialog.
                  To add one: copy both parts, give them a new matching id, then change the
-                 title, module, description and PDF file name (in BOTH data-src and href).
+                 title, module, description and PDF file names. The pop-up shows the file in
+                 data-src; each pdf-button opens a file in a new tab (add more for extra files).
                  Icons come from fontawesome.com/icons (free, solid), e.g. fa-chart-line. -->
             <h3 class="assignments-heading">Assignments I am proud of</h3>
             <div class="assignment-grid">
-                <button class="assignment-tile" type="button" data-dialog="major-1">
+                <button class="assignment-tile" type="button" data-dialog="it1244">
                     <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample assignment title</span>
-                    <span class="assignment-module">Module name · CODE0000</span>
-                </button>
-                <button class="assignment-tile" type="button" data-dialog="major-2">
-                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample assignment title</span>
-                    <span class="assignment-module">Module name · CODE0000</span>
-                </button>
-                <button class="assignment-tile" type="button" data-dialog="major-3">
-                    <i class="fa-solid fa-database" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample assignment title</span>
-                    <span class="assignment-module">Module name · CODE0000</span>
+                    <span class="assignment-title">Sentiment Classification of Movie Reviews</span>
+                    <span class="assignment-module">IT1244 &middot; Group project</span>
                 </button>
             </div>
 
-            <dialog class="assignment-dialog" id="major-1" aria-labelledby="major-1-title">
+            <dialog class="assignment-dialog" id="it1244" aria-labelledby="it1244-title">
                 <div class="dialog-content">
                     <div class="dialog-header">
                         <div>
-                            <h3 id="major-1-title">Sample assignment title</h3>
-                            <p class="duration">Module name · CODE0000</p>
+                            <h3 id="it1244-title">Sentiment Classification of Movie Reviews</h3>
+                            <p class="duration">IT1244 &middot; Group project</p>
                         </div>
                         <button class="dialog-close" type="button" aria-label="Close">&times;</button>
                     </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample assignment title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
-                </div>
-            </dialog>
-
-            <dialog class="assignment-dialog" id="major-2" aria-labelledby="major-2-title">
-                <div class="dialog-content">
-                    <div class="dialog-header">
-                        <div>
-                            <h3 id="major-2-title">Sample assignment title</h3>
-                            <p class="duration">Module name · CODE0000</p>
-                        </div>
-                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+                    <p>In a team of four, we trained models to classify 50,000 movie reviews as positive or negative. We compared Logistic Regression, Naive Bayes and SVM using TF-IDF features and cross-validation, then studied where the models went wrong. Logistic Regression performed best, and most mistakes came from sarcasm and nuanced wording.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/it1244-sentiment-classification-report.pdf" title="Report (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/it1244-sentiment-classification-report.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
+                        </a>
                     </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample assignment title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
-                </div>
-            </dialog>
-
-            <dialog class="assignment-dialog" id="major-3" aria-labelledby="major-3-title">
-                <div class="dialog-content">
-                    <div class="dialog-header">
-                        <div>
-                            <h3 id="major-3-title">Sample assignment title</h3>
-                            <p class="duration">Module name · CODE0000</p>
-                        </div>
-                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
-                    </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample assignment title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
                 </div>
             </dialog>
         </section>
@@ -130,29 +89,115 @@
                 enjoyable and I loved it. <br><br> Skills learnt: Basic Vietnamese, Basic Thai, Cross Cultural Understanding
             </p>
 
-            <h3 class="assignments-heading">Assignments I am proud of</h3>
-            <div class="assignment-grid">
-                <button class="assignment-tile" type="button" data-dialog="minor-1">
-                    <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample assignment title</span>
-                    <span class="assignment-module">Module name · CODE0000</span>
-                </button>
+            <!-- Award: the button opens the certificate pop-up just below -->
+            <div class="award">
+                <i class="fa-solid fa-trophy award-icon" aria-hidden="true"></i>
+                <div class="award-text">
+                    <p class="award-title">NUS Southeast Asian Studies Exposure Course Prize</p>
+                    <p class="award-detail">Best performing student in SE1101E Introduction to Southeast Asia &middot; June 2026</p>
+                </div>
+                <button class="award-button" type="button" data-dialog="se-prize">View certificate</button>
             </div>
 
-            <dialog class="assignment-dialog" id="minor-1" aria-labelledby="minor-1-title">
+            <dialog class="assignment-dialog" id="se-prize" aria-labelledby="se-prize-title">
                 <div class="dialog-content">
                     <div class="dialog-header">
                         <div>
-                            <h3 id="minor-1-title">Sample assignment title</h3>
-                            <p class="duration">Module name · CODE0000</p>
+                            <h3 id="se-prize-title">NUS Southeast Asian Studies Exposure Course Prize</h3>
+                            <p class="duration">Best performing student in SE1101E &middot; 8 June 2026</p>
                         </div>
                         <button class="dialog-close" type="button" aria-label="Close">&times;</button>
                     </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample assignment title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/se1101e-course-prize-certificate.pdf" title="Course prize certificate (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/se1101e-course-prize-certificate.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open certificate in new tab
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+
+            <h3 class="assignments-heading">Assignments I am proud of</h3>
+            <div class="assignment-grid">
+                <button class="assignment-tile" type="button" data-dialog="se1101e-project">
+                    <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                    <span class="assignment-title"><span lang="vi">Hầu Đồng</span> for Emerging Spirit Mediums</span>
+                    <span class="assignment-module">Introduction to Southeast Asia &middot; SE1101E</span>
+                    <span class="assignment-badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Course prize</span>
+                </button>
+                <button class="assignment-tile" type="button" data-dialog="se1101e-essay">
+                    <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                    <span class="assignment-title">Java Man and the Gatekeepers of History</span>
+                    <span class="assignment-module">Introduction to Southeast Asia &middot; SE1101E</span>
+                    <span class="assignment-badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Course prize</span>
+                </button>
+                <button class="assignment-tile" type="button" data-dialog="se2217">
+                    <i class="fa-solid fa-flag" aria-hidden="true"></i>
+                    <span class="assignment-title">A Fictional Speech by General <span lang="vi">Văn Tiến Dũng</span></span>
+                    <span class="assignment-module">War and Southeast Asia &middot; SE2217</span>
+                </button>
+            </div>
+
+            <dialog class="assignment-dialog" id="se1101e-project" aria-labelledby="se1101e-project-title">
+                <div class="dialog-content">
+                    <div class="dialog-header">
+                        <div>
+                            <h3 id="se1101e-project-title"><span lang="vi">Hầu Đồng</span> for Emerging Spirit Mediums</h3>
+                            <p class="duration">Introduction to Southeast Asia &middot; SE1101E</p>
+                        </div>
+                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+                    </div>
+                    <p>For my final creative project, I designed an illustrated manual for new spirit mediums in Vietnam&rsquo;s Mother Goddess (<span lang="vi">Đạo Mẫu</span>) religion, covering its four sacred realms, the <span lang="vi">Hầu Đồng</span> ritual and its history. Alongside it, I made a poster on Vietnam&rsquo;s state-sanctioned psychics, who helped families find soldiers lost in the Vietnam War.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/se1101e-hau-dong-manual.pdf" title="Manual (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/se1101e-hau-dong-manual.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open Manual
+                        </a>
+                        <a class="pdf-button secondary" href="documents/assignments/se1101e-state-sanctioned-psychics-poster.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open Poster
+                        </a>
+                        <a class="pdf-button secondary" href="documents/assignments/se1101e-creative-project-write-up.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open Write-up
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+
+            <dialog class="assignment-dialog" id="se1101e-essay" aria-labelledby="se1101e-essay-title">
+                <div class="dialog-content">
+                    <div class="dialog-header">
+                        <div>
+                            <h3 id="se1101e-essay-title">Java Man and the Gatekeepers of History</h3>
+                            <p class="duration">Introduction to Southeast Asia &middot; SE1101E</p>
+                        </div>
+                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+                    </div>
+                    <p>A reflective essay on how the Java Man fossils were interpreted by European scientists, colonial administrators and Indonesian institutions, and what that shows about who gets to decide what history remembers.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/se1101e-java-man-reflective-essay.pdf" title="Essay (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/se1101e-java-man-reflective-essay.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+
+            <dialog class="assignment-dialog" id="se2217" aria-labelledby="se2217-title">
+                <div class="dialog-content">
+                    <div class="dialog-header">
+                        <div>
+                            <h3 id="se2217-title">A Fictional Speech by General <span lang="vi">Văn Tiến Dũng</span></h3>
+                            <p class="duration">War and Southeast Asia &middot; SE2217</p>
+                        </div>
+                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+                    </div>
+                    <p>A creative essay written as a speech by Vietnamese General <span lang="vi">Văn Tiến Dũng</span> to his troops before Vietnam&rsquo;s 1978 intervention in Cambodia, followed by an analysis of how the speech uses collective identity and history to rally soldiers against the Khmer Rouge.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/se2217-fictional-speech-essay.pdf" title="Essay (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/se2217-fictional-speech-essay.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
+                        </a>
+                    </div>
                 </div>
             </dialog>
         </section>
@@ -163,49 +208,53 @@
             <p class="placeholder">Write a line or two about what these courses taught you.</p>
             <h3 class="assignments-heading">Assignments I am proud of</h3>
             <div class="assignment-grid">
-                <button class="assignment-tile" type="button" data-dialog="cc-1">
+                <button class="assignment-tile" type="button" data-dialog="hs2908">
                     <i class="fa-solid fa-venus-mars" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample essay title</span>
-                    <span class="assignment-module">Sex and Gender · CODE0000</span>
+                    <span class="assignment-title">Rethinking Gender Identity</span>
+                    <span class="assignment-module">Sex and Gender &middot; HS2908</span>
                 </button>
-                <button class="assignment-tile" type="button" data-dialog="cc-2">
+                <button class="assignment-tile" type="button" data-dialog="hsh1000">
                     <i class="fa-solid fa-person" aria-hidden="true"></i>
-                    <span class="assignment-title">Sample essay title</span>
-                    <span class="assignment-module">The Human Condition · CODE0000</span>
+                    <span class="assignment-title">Mortality and Identity in &ldquo;The Hunger Games&rdquo;</span>
+                    <span class="assignment-module">The Human Condition &middot; HSH1000</span>
                 </button>
             </div>
 
-            <dialog class="assignment-dialog" id="cc-1" aria-labelledby="cc-1-title">
+            <dialog class="assignment-dialog" id="hs2908" aria-labelledby="hs2908-title">
                 <div class="dialog-content">
                     <div class="dialog-header">
                         <div>
-                            <h3 id="cc-1-title">Sample essay title</h3>
-                            <p class="duration">Sex and Gender · CODE0000</p>
+                            <h3 id="hs2908-title">Rethinking Gender Identity</h3>
+                            <p class="duration">Sex and Gender &middot; HS2908</p>
                         </div>
                         <button class="dialog-close" type="button" aria-label="Close">&times;</button>
                     </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample essay title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
+                    <p>A reflective essay on how my view of gender identity changed during the course: from something purely internal, to something shaped by biology, everyday interactions and institutions.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/hs2908-gender-identity-reflective-essay.pdf" title="Essay (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/hs2908-gender-identity-reflective-essay.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
+                        </a>
+                    </div>
                 </div>
             </dialog>
 
-            <dialog class="assignment-dialog" id="cc-2" aria-labelledby="cc-2-title">
+            <dialog class="assignment-dialog" id="hsh1000" aria-labelledby="hsh1000-title">
                 <div class="dialog-content">
                     <div class="dialog-header">
                         <div>
-                            <h3 id="cc-2-title">Sample essay title</h3>
-                            <p class="duration">The Human Condition · CODE0000</p>
+                            <h3 id="hsh1000-title">Mortality and Identity in &ldquo;The Hunger Games&rdquo;</h3>
+                            <p class="duration">The Human Condition &middot; HSH1000</p>
                         </div>
                         <button class="dialog-close" type="button" aria-label="Close">&times;</button>
                     </div>
-                    <p class="placeholder">2-3 sentences: what the task was, what you did, and what you are proud of.</p>
-                    <iframe class="dialog-pdf" data-src="documents/assignments/sample.pdf" title="Sample essay title (PDF)"></iframe>
-                    <a class="pdf-button" href="documents/assignments/sample.pdf" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
-                    </a>
+                    <p>A show-and-tell project using &ldquo;The Hunger Games&rdquo; to explore how living with the threat of death shapes who we are.</p>
+                    <iframe class="dialog-pdf" data-src="documents/assignments/hsh1000-hunger-games-show-and-tell.pdf" title="Essay (PDF)"></iframe>
+                    <div class="dialog-files">
+                        <a class="pdf-button" href="documents/assignments/hsh1000-hunger-games-show-and-tell.pdf" target="_blank" rel="noopener">
+                            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Open PDF in new tab
+                        </a>
+                    </div>
                 </div>
             </dialog>
         </section>
