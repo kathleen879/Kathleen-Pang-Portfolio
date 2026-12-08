@@ -548,6 +548,56 @@ body:has(dialog[open]) {
     background-color: #fdeeee;
 }
 
+/* "Case study" label: coral instead of the gold prize label */
+.assignment-badge.featured {
+    background-color: #fdeeee;
+    color: var(--colour-primary-dark);
+}
+
+.assignment-tile .assignment-badge.featured svg,
+.assignment-tile .assignment-badge.featured i {
+    color: var(--colour-primary-dark);
+}
+
+/* Case-study pop-up: labels on the left, text on the right (stacked on phones) */
+.case-study {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 14px 20px;
+    margin-bottom: 20px;
+}
+
+.case-study dt {
+    font-weight: bold;
+    color: var(--colour-primary-dark);
+}
+
+.case-study dd {
+    margin: 0;
+}
+
+.case-results {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.case-results li {
+    margin-bottom: 4px;
+}
+
+.case-tools {
+    padding-left: 0;
+    margin-bottom: 16px;
+}
+
+.private-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: gray;
+    font-style: italic;
+}
+
 /* Small "Course prize" label on a tile */
 .assignment-badge {
     display: inline-flex;
@@ -908,6 +958,16 @@ body:has(dialog[open]) {
 
     .award-button {
         width: 100%;
+    }
+
+    /* Case study: each label sits above its text */
+    .case-study {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .case-study dd {
+        margin-bottom: 12px;
     }
 
     /* Hobbies: 2 columns. Wide tiles span both columns. */

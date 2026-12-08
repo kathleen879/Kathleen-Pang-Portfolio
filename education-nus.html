@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What I learnt at the National University of Singapore</title>
-    <link rel="stylesheet" href="css/style.css?v=6">
-    <script src="js/main.js?v=6" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=7">
+    <script src="js/main.js?v=7" defer></script>
     <script src="https://kit.fontawesome.com/9365b38aae.js" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -55,12 +55,83 @@
                  Icons come from fontawesome.com/icons (free, solid), e.g. fa-chart-line. -->
             <h3 class="assignments-heading">Assignments I am proud of</h3>
             <div class="assignment-grid">
+                <button class="assignment-tile" type="button" data-dialog="dsa3101">
+                    <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    <span class="assignment-title">Real-Time Payment Fraud Detection</span>
+                    <span class="assignment-module">Data Science in Practice &middot; DSA3101</span>
+                    <span class="assignment-badge featured"><i class="fa-solid fa-star" aria-hidden="true"></i> Case study</span>
+                </button>
                 <button class="assignment-tile" type="button" data-dialog="it1244">
                     <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
                     <span class="assignment-title">Sentiment Classification of Movie Reviews</span>
                     <span class="assignment-module">Artificial Intelligence: Technology and Impact &middot; IT1244</span>
                 </button>
             </div>
+
+            <!-- Case study: no PDF here. Labelled parts instead of one paragraph. -->
+            <dialog class="assignment-dialog" id="dsa3101" aria-labelledby="dsa3101-title">
+                <div class="dialog-content">
+                    <div class="dialog-header">
+                        <div>
+                            <h3 id="dsa3101-title">Real-Time Payment Fraud Detection</h3>
+                            <p class="duration">Data Science in Practice &middot; DSA3101 &middot; Team of six</p>
+                        </div>
+                        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+                    </div>
+
+                    <dl class="case-study">
+                        <dt>The problem</dt>
+                        <dd>
+                            When a card payment comes in, the bank has to decide in under 50&nbsp;ms whether to let it
+                            through, ask the customer to verify it (3-D Secure), or block it. Every unnecessary check
+                            annoys a genuine customer, so the system had to catch fraud while challenging only about
+                            2% of payments.
+                        </dd>
+
+                        <dt>What we built</dt>
+                        <dd>
+                            A live fraud-decision system made of six components, each answering one question about a
+                            payment, feeding a decision layer that chooses the action. It ran in Docker on AWS and
+                            scored batches of up to 500,000 streamed transactions.
+                        </dd>
+
+                        <dt>My role</dt>
+                        <dd>
+                            I owned the <strong>Shared-Entity Linkage Risk Detector</strong>, which spots payments
+                            linked to other customers through a shared device or address, in patterns that have
+                            historically meant fraud. I replaced its first rule-based version with a graded score
+                            learned from past fraud rates. When a live batch showed it answering only 1% of payments,
+                            I traced the cause to the queue delivering transactions out of order and released a
+                            version that scores late arrivals. I also took turns leading documentation and the
+                            presentation.
+                        </dd>
+
+                        <dt>Results</dt>
+                        <dd>
+                            <ul class="case-results">
+                                <li>Payments scored: <strong>7% &rarr; 95%</strong></li>
+                                <li>Fraud ranking (AUC) where scored: <strong>0.48 &rarr; 0.64</strong></li>
+                                <li>Live batch of 506,691 payments: <strong>94.8% answered</strong>, up from about 1% on the batch before the fix</li>
+                            </ul>
+                        </dd>
+                    </dl>
+
+                    <ul class="skill-list case-tools" aria-label="Tools used">
+                        <li>Python</li>
+                        <li>pandas</li>
+                        <li>NumPy</li>
+                        <li>SQL</li>
+                        <li>AWS S3</li>
+                        <li>Docker</li>
+                        <li>Git</li>
+                    </ul>
+
+                    <p class="private-note">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                        Code is in a private course repository.
+                    </p>
+                </div>
+            </dialog>
 
             <dialog class="assignment-dialog" id="it1244" aria-labelledby="it1244-title">
                 <div class="dialog-content">
