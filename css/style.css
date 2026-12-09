@@ -436,13 +436,6 @@ img {
     outline-offset: 3px;
 }
 
-/* Font Awesome replaces <i> with <svg>, so both are listed */
-.assignment-tile i,
-.assignment-tile svg {
-    font-size: 28px;
-    color: var(--colour-primary-dark);
-}
-
 .assignment-title {
     font-weight: bold;
 }
