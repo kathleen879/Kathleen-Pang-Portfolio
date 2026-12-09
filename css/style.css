@@ -1014,3 +1014,25 @@ body:has(dialog[open]) {
         padding: 16px;
     }
 }
+
+/* Photos inside a blog post (e.g. exchange campuses, Hwa Chong) */
+.post-photo {
+    margin: 20px auto 28px;
+    max-width: 380px;
+    text-align: center;
+}
+
+.post-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.post-photo figcaption {
+    margin-top: 8px;
+    color: gray;
+    font-size: 0.9em;
+    font-style: italic;
+}
