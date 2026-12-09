@@ -598,6 +598,31 @@ body:has(dialog[open]) {
     font-style: italic;
 }
 
+/* Comment from a professor inside an assignment pop-up */
+.prof-comment {
+    margin: 0 0 20px;
+    padding: 14px 18px;
+    border-left: 4px solid var(--colour-primary-dark);
+    background: #fdf3f0;
+    border-radius: 0 6px 6px 0;
+}
+
+.prof-grade {
+    font-weight: bold;
+    color: var(--colour-primary-dark);
+    margin: 0 0 6px;
+}
+
+.prof-comment blockquote {
+    margin: 0 0 8px;
+    font-style: italic;
+}
+
+.prof-comment figcaption {
+    color: gray;
+    font-size: 0.9em;
+}
+
 /* Small "Course prize" label on a tile */
 .assignment-badge {
     display: inline-flex;
